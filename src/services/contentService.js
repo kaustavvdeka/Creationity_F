@@ -1,4 +1,4 @@
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:3000/api';
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://creationity-backend.onrender.com/api';
 
 class ContentService {
   constructor() {
@@ -389,7 +389,7 @@ class ContentService {
 
       // Check if it's a network error
       if (error.message.includes('Failed to fetch') || error.message.includes('NetworkError')) {
-        throw new Error('Cannot connect to server. Please make sure the backend is running on localhost:3000');
+        throw new Error('Cannot connect to server. Please make sure the backend is running.');
       }
 
       throw error;

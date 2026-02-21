@@ -7,7 +7,7 @@ import {
     FaComments, FaCircle, FaUserPlus
 } from 'react-icons/fa';
 
-const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:3000/api';
+const API_BASE = import.meta.env.VITE_API_URL || 'https://creationity-backend.onrender.com/api';
 
 const Messages = () => {
     const { user, token, isAuthenticated } = useAuth();
@@ -205,8 +205,8 @@ const Messages = () => {
                                         key={conv._id}
                                         onClick={() => selectConversation(conv)}
                                         className={`w-full p-3 rounded-2xl text-left flex items-center space-x-3 transition-all ${activeConversation?._id === conv._id
-                                                ? 'bg-white/10 border border-white/10'
-                                                : 'hover:bg-white/5'
+                                            ? 'bg-white/10 border border-white/10'
+                                            : 'hover:bg-white/5'
                                             }`}
                                     >
                                         <div className="w-10 h-10 rounded-full bg-gradient-to-br from-purple-500 to-pink-500 p-0.5 flex-shrink-0">
@@ -287,8 +287,8 @@ const Messages = () => {
                                                 className={`flex ${isOwn ? 'justify-end' : 'justify-start'}`}
                                             >
                                                 <div className={`max-w-[75%] px-4 py-2.5 rounded-2xl text-sm ${isOwn
-                                                        ? 'bg-gradient-to-r from-purple-500/80 to-pink-500/80 text-white rounded-br-md'
-                                                        : 'bg-white/5 text-white/80 rounded-bl-md border border-white/5'
+                                                    ? 'bg-gradient-to-r from-purple-500/80 to-pink-500/80 text-white rounded-br-md'
+                                                    : 'bg-white/5 text-white/80 rounded-bl-md border border-white/5'
                                                     }`}>
                                                     <p className="whitespace-pre-wrap break-words">{msg.content}</p>
                                                     <p className={`text-[10px] mt-1 ${isOwn ? 'text-white/50' : 'text-white/30'}`}>

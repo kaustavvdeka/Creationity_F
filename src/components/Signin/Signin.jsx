@@ -4,7 +4,7 @@ import { useAuth } from '../../context/AuthContext';
 import { motion, AnimatePresence } from 'framer-motion';
 import { FaEye, FaEyeSlash, FaSpinner, FaArrowLeft, FaCheck } from 'react-icons/fa';
 
-const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:3000/api';
+const API_BASE = import.meta.env.VITE_API_URL || 'https://creationity-backend.onrender.com/api';
 
 const Signin = () => {
   const { signup } = useAuth();

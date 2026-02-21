@@ -79,7 +79,8 @@ const AllContent = () => {
   const getImageUrl = (url) => {
     if (!url) return null;
     if (url.startsWith('http')) return url;
-    return `http://localhost:3000${url}`;
+    const backendURL = import.meta.env.VITE_BACKEND_URL || 'https://creationity-backend.onrender.com';
+    return `${backendURL}${url}`;
   };
 
   const cardVariants = {
@@ -239,8 +240,8 @@ const AllContent = () => {
                       <button
                         onClick={() => handleLike(currentItem._id)}
                         className={`flex items-center space-x-1.5 transition-all duration-300 ${currentItem.likes?.includes(user?._id)
-                            ? 'text-red-400'
-                            : 'text-white/40 hover:text-red-400'
+                          ? 'text-red-400'
+                          : 'text-white/40 hover:text-red-400'
                           } ${likeAnimation ? 'animate-heartBeat' : ''}`}
                       >
                         <FaHeart size={16} />

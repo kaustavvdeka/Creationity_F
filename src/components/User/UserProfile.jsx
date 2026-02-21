@@ -8,7 +8,7 @@ import {
 } from 'react-icons/fa';
 import contentService from '../../services/contentService';
 
-const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:3000/api';
+const API_BASE = import.meta.env.VITE_API_URL || 'https://creationity-backend.onrender.com/api';
 
 const UserProfile = () => {
     const { username } = useParams();
@@ -185,8 +185,8 @@ const UserProfile = () => {
                             onClick={handleFollow}
                             disabled={followLoading}
                             className={`px-6 py-2.5 rounded-2xl font-semibold text-sm flex items-center transition-all ${isFollowing
-                                    ? 'bg-white/10 text-white/70 hover:bg-red-500/20 hover:text-red-400 border border-white/10'
-                                    : 'bg-gradient-to-r from-purple-500 to-pink-500 text-white hover:shadow-lg hover:shadow-purple-500/20'
+                                ? 'bg-white/10 text-white/70 hover:bg-red-500/20 hover:text-red-400 border border-white/10'
+                                : 'bg-gradient-to-r from-purple-500 to-pink-500 text-white hover:shadow-lg hover:shadow-purple-500/20'
                                 }`}
                         >
                             {followLoading ? (

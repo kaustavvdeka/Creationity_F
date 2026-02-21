@@ -12,7 +12,7 @@ const Home = () => {
     const [counts, setCounts] = useState({ users: 0, posts: 0, likes: 0, views: 0 });
     const [unreadMessages, setUnreadMessages] = useState(0);
 
-    const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:3000/api';
+    const API_BASE = import.meta.env.VITE_API_URL || 'https://creationity-backend.onrender.com/api';
 
     useEffect(() => {
         // Animated counters

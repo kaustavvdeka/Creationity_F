@@ -29,7 +29,8 @@ const Drawing = () => {
   const getImageUrl = (url) => {
     if (!url) return null;
     if (url.startsWith('http')) return url;
-    return `http://localhost:3000${url}`;
+    const backendURL = import.meta.env.VITE_BACKEND_URL || 'https://creationity-backend.onrender.com';
+    return `${backendURL}${url}`;
   };
 
   return (
